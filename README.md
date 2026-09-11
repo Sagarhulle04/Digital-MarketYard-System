@@ -13,6 +13,8 @@ A modern Spring Boot web application designed to digitize traditional agricultur
 **Presented By:**
 - Dayanand Jagdale 
 - Saurabh Aglave   
+- Sagar Hulle   
+- Rohit Bandgar   
 **Under the guidance of:** Prof. Harish T. Gurme
 
 ## 📖 Table of Contents
